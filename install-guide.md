@@ -144,7 +144,6 @@ Before you plug anything in, check:
 
 Push the power plug into the matching socket on the back of the head unit until it clicks. It only fits one way round.
 
-<!-- images/install/03-9-lead-into-unit.svg -->
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/power-plug-in.jpg" alt="Power plug and RCA leads plugged into the back of the head unit" width="520"></p>
 
 ## 4. PLUG IN
