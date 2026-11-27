@@ -88,6 +88,8 @@ Nothing in the car gets cut or spliced. Instead, we extend the head unit's two p
 | Part | Price | About | Links to buy | Search term |
 | --- | --- | --- | --- | --- |
 | Spare power harness | $4 | A spare of the head unit's power plug (generic ISO lead), in case you need a new one. | [AliExpress](https://www.aliexpress.com/item/1005006782766797.html) | 'Car stereo ISO cable male' · 'ISO wiring harness male plug' |
+| Reverse camera | $5 | Adds a rear view on the head unit's screen. Plugs into the reverse camera input on the back of the head unit. The camera also needs its own power, which this guide doesn't cover. | [AliExpress](https://www.aliexpress.com/item/1005012053048051.html) | 'Car reverse camera' · 'Reversing camera RCA' |
+| Radio antenna | $5 | Lets the head unit's own radio work. Plugs into the **ANT** socket on the back. The Falcon's antenna stays on the factory stereo. | [AliExpress](https://www.aliexpress.com/item/1005005732812892.html) | 'Car radio antenna stick on' |
 | UV clear coat | $28 | Extra UV protection for the bracket if your windows aren't tinted. It doesn't replace ASA or ABS in a car that sits in the sun. | [Supercheap](https://www.supercheapauto.com.au/p/mtn-mtn-pro-high-heat-clear-coat-400ml-spray-paint/688225.html) | 'UV clear coat spray' · 'High heat clear coat' |
 
 ---

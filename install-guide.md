@@ -149,8 +149,10 @@ Push the power plug into the matching socket on the back of the head unit until 
 ## 4. PLUG IN
 
 1. Plug the audio cable into the red and white RCA outs (**L-OUT / R-OUT**, not MIC IN), and the other end into the car's AUX. *Most Falcons have the AUX right next to the cigarette lighter.*
-2. If your head unit came with a reverse camera or radio antenna, plug them in.
-3. If you haven't already, plug in your head unit's power cable.
+2. If you haven't already, plug in your head unit's power cable.
+
+> [!TIP]
+> Want a reverse camera or the head unit's own radio? You can add a reverse camera or a radio antenna (about $5 each, see the [optional parts](parts-list.md#optional)). If you have them, plug them into the back of the head unit now, while it's easy to reach.
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/power-plug-in.jpg" alt="Back of the head unit: power plug in, and the RCA lead in the red and white L-OUT / R-OUT" width="520"></p>
 
@@ -308,4 +310,4 @@ Your power plug is now grounded, connected to the fuse box and waiting in the sl
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Install Guide v1.6 · 27 November 2026
+FG FALCON SINGLE-DIN Head Unit Install Guide v1.7 · 28 November 2026

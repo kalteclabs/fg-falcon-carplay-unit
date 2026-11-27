@@ -33,7 +33,10 @@ No tools needed. Grip the bottom lip and pull it firmly towards you. It's held b
 
 ## 3. CONNECT THE LEADS TO THE HEAD UNIT
 
-Push the power lead's plug into the matching socket on the back of the head unit until it clicks. It only fits one way round. Plug the red and white ends of the RCA-to-AUX lead into the RCA outs marked **L-OUT / R-OUT**, not MIC IN. If your head unit came with a reverse camera or radio antenna, plug them in too. [More detail](install-guide.md#4-plug-in).
+Push the power lead's plug into the matching socket on the back of the head unit until it clicks. It only fits one way round. Plug the red and white ends of the RCA-to-AUX lead into the RCA outs marked **L-OUT / R-OUT**, not MIC IN. [More detail](install-guide.md#4-plug-in).
+
+> [!TIP]
+> Want a reverse camera or the head unit's own radio? You can add a reverse camera or a radio antenna (about $5 each, see the [optional parts](parts-list.md#optional)). If you have them, plug them into the back of the head unit now, while it's easy to reach.
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/power-plug-in.jpg" alt="Back of the head unit with the power lead plugged in and the RCA lead in the red and white outs" width="480"></p>
 
@@ -137,4 +140,4 @@ Email us at [aaron@kaltec.au](mailto:aaron@kaltec.au). If anything arrives fault
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Kit Guide v1.3 · 27 November 2026
+FG FALCON SINGLE-DIN Head Unit Kit Guide v1.4 · 28 November 2026
