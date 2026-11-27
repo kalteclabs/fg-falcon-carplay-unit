@@ -96,7 +96,7 @@ Tested on a Bambu Lab H2S with a 0.4 mm nozzle and the textured PEI plate. Start
   <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/unit-in-bracket-front.jpg" alt="Head unit pressed into the bracket" height="280">
 </p>
 
-Fits every FG, FG MkII and FG-X, sedan and ute (XR6, XR8, G6E, G6, XT). Not FPV, because the push-start button sits in the tray.
+For FG-X and FG MkI and MkII Falcons, sedan and ute (XR6, XR8, G6E, G6, XT). Not suitable for FPV, because the push-start button sits in the tray.
 
 | Model | Sedan | Ute |
 |---|:---:|:---:|
@@ -126,4 +126,4 @@ Ready? Fit it with the [install guide](install-guide.md).
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Free Bracket v1.6 · 27 November 2026
+FG FALCON SINGLE-DIN Head Unit Free Bracket v1.7 · 28 November 2026

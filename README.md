@@ -77,7 +77,7 @@ Bought a KALTEC kit? Follow the shorter **[kit guide](kit-guide.md)**.
 
 ## FITMENT
 
-Fits every FG, FG MkII and FG-X, sedan and ute (XR6, XR8, G6E, G6, XT). Not FPV, because the push-start button sits in the tray.
+For FG-X and FG MkI and MkII Falcons, sedan and ute (XR6, XR8, G6E, G6, XT). Not suitable for FPV, because the push-start button sits in the tray.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/tissue-box-in-dash.jpg" alt="The factory tissue box in an FG Falcon" height="260">
@@ -154,4 +154,4 @@ Credit KALTEC with a link to this repo, and release anything you change under th
 
 **KALTEC · CC BY-SA 4.0 · [github.com/kalteclabs/fg-falcon-carplay-unit](https://github.com/kalteclabs/fg-falcon-carplay-unit)**
 
-FG FALCON SINGLE-DIN Head Unit README v1.6 · 27 November 2026
+FG FALCON SINGLE-DIN Head Unit README v1.7 · 28 November 2026
