@@ -185,7 +185,7 @@ If your unit came with a metal sleeve, remove it first. Then press the head unit
 ## 6. TEST IT
 
 1. Turn the key on. The head unit starts up. On the factory stereo, press <kbd>MEDIA</kbd> to cycle through the sources until it shows AUX.
-2. Connect your phone and play something. Check maps, radio and anything else your unit has. On most units the USB port is on the front.
+2. Connect your phone. Wireless unit: turn on Bluetooth and pair it. Wired unit: plug it into the USB port (on the front of most units). Play something and check the sound comes through the car's speakers, then check maps, radio and anything else your unit has.
 3. **Fuse box:** turn the key off. The unit must switch off. Turn it back on: the clock and settings should still be there. Then clip the interior panel back on.
 
 > [!TIP]
