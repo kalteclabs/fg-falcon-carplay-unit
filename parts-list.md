@@ -50,7 +50,7 @@ Any head unit works, as long as it's **single DIN**: the standard 18 × 5 cm siz
 | Single-DIN head unit | $50 | Any single-DIN unit works. Some come with an antenna, reverse camera or GPS module. | [AliExpress](https://www.aliexpress.com/item/1005007025889615.html) | 'Single din head unit' · 'Single din CarPlay' |
 | 2 plastic Ford interior clips | $4 for 50 | Reuse the pair off your tissue box. Only buy if yours break. KALTEC brackets and kits include spares. | [AliExpress](https://www.aliexpress.com/item/32989988241.html) | 'HE08 clips' · 'Ford interior trim clips' |
 | Audio cable, 2× RCA to 3.5 mm | $4 | Runs sound from the head unit's RCA outs into the Falcon's AUX, through the factory speakers. | [AliExpress](https://www.aliexpress.com/item/1326108747.html) · [Bunnings](https://www.bunnings.com.au/antsig-1-5m-3-5mm-aux-to-rca-cable_p0286420) | 'RCA to 3.5 mm' · 'RCA to AUX cable' |
-| Heat-shrink tubing | $15 for 24 (a few dollars on AliExpress) | Covers every join and the unused wire ends so nothing shorts. | [Supercheap](https://www.supercheapauto.com.au/p/sca-sca-heat-shrink-tubing---assorted-3.2-6.4mm-24-piece/120316.html) | 'Heat shrink tubing assorted' |
+| Heat-shrink tubing | $5 | Covers every join and the unused wire ends so nothing shorts. | [Supercheap](https://www.supercheapauto.com.au/p/sca-sca-heat-shrink-tubing---assorted-3.2-6.4mm-24-piece/120316.html) | 'Heat shrink tubing assorted' |
 
 ### CIGARETTE POWER
 
@@ -205,4 +205,4 @@ Layouts are similar across FG models and years, but not identical. Always check 
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Parts List v1.5 · 27 November 2026
+FG FALCON SINGLE-DIN Head Unit Parts List v1.6 · 28 November 2026
