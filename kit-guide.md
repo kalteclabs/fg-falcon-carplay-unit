@@ -74,8 +74,8 @@ New to fuse taps? It's the same method as wiring in a dash cam. If you haven't d
 
 **4d · Fit the taps:** look at the wire colour at the base of the connector, or by the marking.
 
-- **Red = BATTERY (ALWAYS ON), 10A fuse fitted:** goes in an always-on fuse slot. On our FG, fuse 15.
-- **Yellow = ACC (KEY ON), 7.5A fuse fitted:** goes in a key-on fuse slot. On our FG, fuse 21.
+- **Red = BATTERY (ALWAYS ON), 10A fuse fitted:** goes in an always-on fuse slot.
+- **Yellow = ACC (KEY ON), 7.5A fuse fitted:** goes in a key-on fuse slot.
 
 Pull the car's fuse out of that slot, push it into the empty slot on the tap, then push the tap into the fuse slot.
 
@@ -83,56 +83,30 @@ Check your own layout first, as layouts differ between years. Don't tap airbag (
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-fuse-box-labelled.jpg" alt="The fuse box with fuses 15 and 21 taken out: fuse 15 (red, BATTERY, ALWAYS ON) in the top row and fuse 21 (yellow, ACC, KEY ON) at the right of the bottom row" width="560"></p>
 
-## 5. PLUG THE AUX LEAD INTO THE FALCON
+## 5. CLIP THE BRACKET INTO THE TISSUE BOX SLOT
 
-Plug the other end of the RCA-to-AUX lead into the Falcon's AUX input. Most Falcons have the AUX right next to the cigarette lighter. Push it all the way in.
+Plug the audio lead into the Falcon's AUX input. Most Falcons have the AUX right next to the cigarette lighter. otherwise you may need toget a longer cable if yours is in the centre console.
 
-## 6. CLIP THE BRACKET INTO THE TISSUE BOX SLOT
-
-The head unit comes already fitted in the bracket. Tuck the wiring behind the head unit so nothing gets pinched, line the bracket up with the slot, and push it in evenly, both sides at once, until both clips click. [More detail](install-guide.md#5-secure-it).
+Insert the head unit into the bracket, and clip it into the dash where the tissue box used to be. Tuck the wiring behind the head unit so nothing gets pinched, line the bracket up with the slot, and push it in evenly, both sides at once, until both clips click. [More detail](install-guide.md#5-secure-it).
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/fg-installed-side.jpg" alt="The head unit and bracket clipped into the FG Falcon's tissue box slot" width="520"></p>
 
-## 7. TURN ON AND SELECT AUX
+## 6. TURN ON AND TEST
 
-Reconnect the battery if you disconnected it. Turn the key on and the head unit starts up. On the factory stereo, press <kbd>MEDIA</kbd> until the display shows AUX. **Fuse tap power:** turn the key off and check the unit switches off, then back on and check the clock and settings are still there. Then clip the console panel back on. [More detail](install-guide.md#6-test-it).
+Reconnect the battery if you disconnected it. Turn the key on and the head unit starts up. On the factory stereo, press <kbd>MEDIA</kbd> until the display shows AUX. [More detail](install-guide.md#6-test-it).
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/install/06-aux-selected.png" alt="Press MEDIA on the factory stereo until the display shows AUX" width="520"></p>
 
-## 8. CONNECT YOUR PHONE
-
 Plug your phone into the USB port on the front of the head unit, at the front left below the volume knob, with a good data cable (some cheap cables only charge). **Wireless CarPlay:** turn on Bluetooth on your phone to connect without the cable. Either way, check CarPlay is allowed on your phone: Settings → General → CarPlay.
-
-<p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-usb-front.jpg" alt="The USB ports on the front left of the head unit, below the volume knob" width="480"></p>
 
 **Done.** The head unit turns on and off with the key.
 
 ---
 
-## QUICK FIXES
-
-**No sound**
-- Check the RCA lead is in **L-OUT / R-OUT**, not MIC IN.
-- Press <kbd>MEDIA</kbd> on the factory stereo until it shows AUX.
-- Push the AUX plug fully in, and turn up the volume on the head unit as well as the car.
-
-**No power**
-- **Cigarette power:** push the plug all the way into the socket. Test the socket with a phone charger with the key on, and check the fuse in the plug's tip (unscrew the ring).
-- **Fuse tap power:** check both taps are pushed fully in and the ground bolt is tight.
-- Check the fuse on the back of the head unit.
-
-**Phone won't connect**
-- **Wired:** use a good data cable, plugged into the head unit's USB port.
-- **Wireless:** Bluetooth on. Forget the head unit on your phone and connect again, or use the cable.
-- Restart the head unit: key off, wait 10 seconds, key on.
-
-More fixes are in [troubleshooting](parts-list.md#troubleshooting).
-
----
-
 ## HELP
 
-Email us at [aaron@kaltec.au](mailto:aaron@kaltec.au). If anything arrives faulty or not as described, email us and we'll sort it out.
+contact me directly at aaron@kaltec.au if you're having issues or see below for more info.
+[troubleshooting](parts-list.md#troubleshooting).
 
 ---
 
