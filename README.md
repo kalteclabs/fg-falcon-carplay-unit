@@ -135,11 +135,11 @@ Got a kit? The **[kit guide](kit-guide.md)** walks you through fitting it.
 
 ## WHY IT'S FREE
 
-This started as a one-off for one FG. Now the bracket and the full guide are open source, so any Falcon owner can fit CarPlay for the cost of the parts.
+There's never been a cheap, plug-and-play way to get CarPlay in these cars. KALTEC is run by a 21-year-old software engineering student who daily drives a 2012 Ford Falcon, and with the crackdown on mobile phone use behind the wheel, CarPlay had to happen. What started as a one-off for one FG is now open source: the bracket and the full guide are free, so any Falcon owner can fit CarPlay for the cost of the parts.
 
 **Built by a Falcon owner, for the Falcon owners who still drive and appreciate this piece of Australian engineering. No more overpriced aftermarket head unit swaps that cost an arm and a leg.**
 
-KALTEC is run by a 21-year-old software engineering student. Star this repo to support the project, and it'll help us reach more Falcon owners.
+Star this repo to support the project, and it'll help us reach more Falcon owners.
 
 ---
 
@@ -154,4 +154,4 @@ Credit KALTEC with a link to this repo, and release anything you change under th
 
 **KALTEC · CC BY-SA 4.0 · [github.com/kalteclabs/fg-falcon-carplay-unit](https://github.com/kalteclabs/fg-falcon-carplay-unit)**
 
-FG FALCON SINGLE-DIN Head Unit README v1.7 · 28 November 2026
+FG FALCON SINGLE-DIN Head Unit README v1.8 · 30 November 2026
