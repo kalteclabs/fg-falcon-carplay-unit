@@ -1,7 +1,7 @@
 <img alt="KALTEC · FG FALCON CARPLAY UNIT · KIT GUIDE" src="https://raw.githubusercontent.com/kalteclabs/.github/main/brand/fg/kaltec-fg-kit-header.png" width="100%">
 
 ### Kit guide: fitting your KALTEC FG Falcon CarPlay kit
-# kits available at kaltec.au
+Kits are available at [kaltec.au](https://kaltec.au).
 ## Video: coming soon
 
 This guide is for KALTEC kit owners: cigarette power or fuse tap power, with wired or wireless CarPlay. Everything is ready to plug in, so there's nothing to build. For more detail on any step, see the full [install guide](install-guide.md).
@@ -10,7 +10,7 @@ This guide is for KALTEC kit owners: cigarette power or fuse tap power, with wir
 
 ## 1. WHAT'S IN THE BOX
 
-- Single-DIN CarPlay head unit (wired or wireless), already fitted in the KALTEC bracket
+- Single-DIN CarPlay head unit (wired or wireless), already fitted in the KALTEC bracket, so there's no need to fit it yourself
 - The bracket is printed in ASA, with the plastic Ford interior clips already fitted (plus spares)
 - RCA-to-AUX lead
 - Power lead: cigarette power or fuse tap power
@@ -46,7 +46,10 @@ Push the power lead's plug into the matching socket on the back of the head unit
 
 **Cigarette power:** plug the cigarette plug into the Falcon's cigarette socket, below the slot. That's it.
 
-<p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/cig-lead-2.jpg" alt="The cigarette power lead" width="420"></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/cig-lead-2.jpg" alt="The cigarette power lead" height="260">
+  <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-installed-cig.jpg" alt="The cigarette power kit fitted, with the plug in the cigarette socket below the head unit" height="260">
+</p>
 
 **Fuse tap power:** the lead's two power wires connect to the fuse box with two fuse taps, the ground wire goes under a bolt in the slot, and the cable hides behind the console panel.
 
@@ -55,7 +58,7 @@ New to fuse taps? It's the same method as wiring in a dash cam. If you haven't d
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/fuse-lead-ends.jpg" alt="The fuse tap power lead's ends: two fuse taps and the ground wire, highlighted" width="480"></p>
 
 > [!WARNING]
-> **Disconnect the battery before you start.** Take the key out, then disconnect the battery's negative (−) terminal, so nothing is live while you work on the fuse box. Reconnect it before you test in step 7.
+> **Disconnect the battery before you start.** Take the key out, then disconnect the battery's negative (−) terminal, so nothing is live while you work on the fuse box. Reconnect it before you test in step 6.
 
 **4a · Ground:** with the tissue box out, locate one of the two bolts inside the slot where the tissue box was. Loosen it with an 8 mm socket, slide the fork ground lead (the shortest wire) under it and tighten it back down. Give it a tug to check it's tight. [More detail](install-guide.md#72-connect-the-ground).
 
@@ -65,7 +68,7 @@ New to fuse taps? It's the same method as wiring in a dash cam. If you haven't d
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-fuse-box-location.jpg" alt="The fuse box cover under the dash, to the right of the steering column" width="360"></p>
 
-**4c · Route the wires:** pop off the plastic panel on the driver's side of the centre console, below the slot. Run the two power wires down behind the panel and behind the steering column to the fuse box. Leave the panel off until you've tested in step 7. [More detail](install-guide.md#74-route-the-wires).
+**4c · Route the wires:** pop off the plastic panel on the driver's side of the centre console, below the slot. Run the two power wires down behind the panel and behind the steering column to the fuse box. Leave the panel off until you've tested in step 6. [More detail](install-guide.md#74-route-the-wires).
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-console-panel-on.jpg" alt="The console panel on the driver's side, in place" height="300">
@@ -85,9 +88,9 @@ Check your own layout first, as layouts differ between years. Don't tap airbag (
 
 ## 5. CLIP THE BRACKET INTO THE TISSUE BOX SLOT
 
-Plug the audio lead into the Falcon's AUX input. Most Falcons have the AUX right next to the cigarette lighter. otherwise you may need toget a longer cable if yours is in the centre console.
+Plug the audio lead into the Falcon's AUX input. Most Falcons have the AUX right next to the cigarette lighter. Otherwise, you may need to get a longer cable if yours is in the centre console.
 
-Insert the head unit into the bracket, and clip it into the dash where the tissue box used to be. Tuck the wiring behind the head unit so nothing gets pinched, line the bracket up with the slot, and push it in evenly, both sides at once, until both clips click. [More detail](install-guide.md#5-secure-it).
+The head unit comes already fitted in the bracket, so they go in as one. Tuck the wiring behind the head unit so nothing gets pinched, line the bracket up with the slot where the tissue box used to be, and push it in evenly, both sides at once, until both clips click. [More detail](install-guide.md#5-secure-it).
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/fg-installed-side.jpg" alt="The head unit and bracket clipped into the FG Falcon's tissue box slot" width="520"></p>
 
@@ -105,8 +108,7 @@ Plug your phone into the USB port on the front of the head unit, at the front le
 
 ## HELP
 
-contact me directly at aaron@kaltec.au if you're having issues or see below for more info.
-[troubleshooting](parts-list.md#troubleshooting).
+Email us at aaron@kaltec.au if you're having issues, or see [troubleshooting](parts-list.md#troubleshooting).
 
 ---
 
@@ -114,4 +116,4 @@ contact me directly at aaron@kaltec.au if you're having issues or see below for 
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Kit Guide v1.4 · 28 November 2026
+FG FALCON SINGLE-DIN Head Unit Kit Guide v1.5 · 3 December 2026

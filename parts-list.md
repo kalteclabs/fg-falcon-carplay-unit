@@ -18,7 +18,7 @@
 ### This replaces your tissue box (the tray in the dash), with no screws required.
 
 > [!TIP]
-> Don't have a 3D printer? KALTEC brackets, harnesses and full kits are at [kaltec.au](https://kaltec.au), or email [preorder@kalteclabs.com](mailto:preorder@kalteclabs.com). Prices are on the [kits and parts](README.md#kits-and-parts) page.
+> Don't have a 3D printer? KALTEC brackets and full kits are at [kaltec.au](https://kaltec.au). Use code XMAS10 for $10 AUD off any order until 26 December 2026. Prices are on the [kits and parts](README.md#kits-and-parts) page.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/bracket.jpg" alt="The KALTEC FG bracket, printed in black" height="260">
@@ -35,7 +35,7 @@
 
 ## PARTS
 
-Building this yourself costs about **A$70** in parts, head unit included (A$65–75 depending on how you power it). Most of that is the head unit itself (about $50).
+Building this yourself costs about **$70 AUD** in parts, head unit included ($65–75 AUD depending on how you power it). Most of that is the head unit itself (about $50).
 Prices are in AUD. The links are the exact parts we used. Copy the **search term** into AliExpress for the current cheapest options.
 
 Any head unit works, as long as it's **single DIN**: the standard 18 × 5 cm size, not double DIN. 
@@ -60,7 +60,7 @@ The easy one. A cigarette plug lead joins to the head unit's power plug and plug
 | --- | --- | --- | --- | --- |
 | Cigarette plug lead | $3 for 2 | Plugs into the factory outlet under the slot. Get one with a **10A fuse** and **0.75 mm² or thicker** wire. | [AliExpress](https://www.aliexpress.com/item/1005007145876029.html) | 'Fused cigarette plug 10A' · 'Cigarette lighter male plug' |
 
-**Cigarette power total: about A$65**
+**Cigarette power total: about $65 AUD**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/cig-lead-3.jpg" alt="A finished cigarette power lead" height="260">
@@ -79,7 +79,7 @@ Nothing in the car gets cut or spliced. Instead, we extend the head unit's two p
 | Mini blade fuses: one **10A** and one **5A** | $4 for 6 | **10A** in the ALWAYS ON tap, **5A** in the KEY ON tap. Don't rely on the fuses that come with the taps. This pack has both. | [Supercheap](https://www.supercheapauto.com.au/p/sca-sca-automotive-fuses-mini-blade-assorted-6-pack/726752.html) | 'Mini blade fuse 10A' · 'Mini blade fuse 5A' |
 | Wire | $10 for 4 m | Extends the power wires to the fuse box. Use **0.75 mm² or thicker**. Supercheap's "4 mm" cable is sized by outside diameter; its core is about 1.85 mm². | [AliExpress](https://www.aliexpress.com/item/1005009017260144.html) · [Supercheap](https://www.supercheapauto.com.au/p/sca-sca-automotive-cable-single-core-15a-4mm-x-4m-blue/376702.html) | '0.75 mm² automotive wire' · '18 AWG automotive wire' |
 
-**Fuse tap power total: about A$75**
+**Fuse tap power total: about $75 AUD**
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/fuse-lead.jpg" alt="A finished fuse tap power lead: power plug, ground terminal and two fuse taps" width="480"></p>
 
@@ -102,7 +102,7 @@ Nothing in the car gets cut or spliced. Instead, we extend the head unit's two p
 - Optional: a plastic trim tool
 - Optional: a multimeter or test light
 
-**You'll also need** a KALTEC bracket ([kaltec.au](https://kaltec.au) or [preorder@kalteclabs.com](mailto:preorder@kalteclabs.com); see [kits and parts](README.md#kits-and-parts)), or a 3D printer and ASA or ABS filament to print your own.
+**You'll also need** a KALTEC bracket ([kaltec.au](https://kaltec.au); see [kits and parts](README.md#kits-and-parts)), or a 3D printer and ASA or ABS filament to print your own.
 
 Once you have all the items needed, **star this repo** and fit the unit in your Falcon with the [install guide](install-guide.md).
 
@@ -207,4 +207,4 @@ Layouts are similar across FG models and years, but not identical. Always check 
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Parts List v1.6 · 28 November 2026
+FG FALCON SINGLE-DIN Head Unit Parts List v1.7 · 3 December 2026

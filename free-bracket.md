@@ -13,7 +13,7 @@
 </p>
 
 > [!TIP]
-> Don't have a 3D printer? Ready-made KALTEC brackets and kits are at [kaltec.au](https://kaltec.au), or email [preorder@kalteclabs.com](mailto:preorder@kalteclabs.com). Prices are on the [kits and parts](README.md#kits-and-parts) page.
+> Don't have a 3D printer? Ready-made KALTEC brackets and kits are at [kaltec.au](https://kaltec.au). Use code XMAS10 for $10 AUD off any order until 26 December 2026. Prices are on the [kits and parts](README.md#kits-and-parts) page.
 
 ---
 
@@ -126,4 +126,4 @@ Ready? Fit it with the [install guide](install-guide.md).
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Free Bracket v1.7 · 28 November 2026
+FG FALCON SINGLE-DIN Head Unit Free Bracket v1.8 · 3 December 2026

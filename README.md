@@ -16,12 +16,12 @@
 
 The CarPlay head unit takes the place of the tissue box under your factory stereo. The factory stereo stays, and the sound plays through your Falcon's own speakers via the AUX. **No splicing or cutting into any of your car's wiring.**
 
-The parts cost about **A$70**, head unit included (A$65–75 depending on how you power it). The bracket print file is **free** from KALTEC, and the full install guide and parts list are open source too.
+The parts cost about **$70 AUD**, head unit included ($65–75 AUD depending on how you power it). The bracket print file is **free** from KALTEC, and the full install guide and parts list are open source too.
 
 It's fully reversible: keep the tissue box, and it goes straight back in. The bracket can also hold a second radio instead, if you're running aftermarket speakers or a subwoofer.
 
 > [!TIP]
-> **Rather not build it?** Ready-made KALTEC kits are at [kaltec.au](https://kaltec.au). Join the list before kaltec.au launches and get A$20 off any full kit: email [preorder@kalteclabs.com](mailto:preorder@kalteclabs.com). See [kits and parts](#kits-and-parts).
+> **Rather not build it?** Ready-made kits are at [kaltec.au](https://kaltec.au). Use code XMAS10 for $10 AUD off any order until 26 December 2026. See [kits and parts](#kits-and-parts).
 
 ---
 
@@ -40,8 +40,6 @@ The bracket replaces your tissue box and holds any single-DIN head unit. No scre
 | **GitHub** | STL, 3MF and STEP | Every file, including the STEP for changing the design |
 | **MakerWorld** | Print profile with the settings below | Bambu Lab printers, print straight from Bambu Studio or Handy |
 | **Printables** | STL | Any printer and slicer |
-
-> **TODO (Aaron):** confirm the Printables listing is live and the link above is right, and paste the current MakerWorld and Printables descriptions so they can be matched to this copy.
 
 **Printing it:** ASA or ABS recommended. PETG has been tested and works, but it handles heat less well, so use ASA or ABS if the car sits in the sun. PLA isn't suitable. 0.2 mm layers, 4 walls, 5 top and bottom layers, 35% gyroid infill, no supports, front face down. About 3 hours and 73 g of ASA on a Bambu Lab H2S.
 
@@ -97,37 +95,30 @@ For FG-X and FG MkI and MkII Falcons, sedan and ute (XR6, XR8, G6E, G6, XT). Not
 
 ## KITS AND PARTS
 
-Ready-made KALTEC kits and parts, for anyone without a 3D printer or who'd rather not make the power lead. **Kits are ready from 1 December 2026.** Full prices, excluding shipping:
+Ready-made KALTEC kits and parts, for anyone without a 3D printer or who'd rather not make the power lead. Full prices, excluding shipping:
 
 | Product | Options | Full price |
 | --- | --- | --- |
-| FG Falcon CarPlay Kit (cigarette power) | Wired CarPlay / Wireless CarPlay | A$120 / A$140 |
-| FG Falcon CarPlay Kit (fuse tap power) | Wired CarPlay / Wireless CarPlay | A$150 / A$170 |
-| FG Falcon Single-DIN Replacement for Tissue Box (the bracket) | Textured / Carbon fibre finish | A$50 / A$60 |
-| Cigarette to Power Harness for FG Falcon | | A$40 |
-| Fuse Box to Power Harness for FG Falcon | | A$60 |
+| [FG Falcon CarPlay Kit (cigarette power)](https://kaltec.au) | Wired CarPlay / Wireless CarPlay | $120 AUD / $140 AUD |
+| [FG Falcon CarPlay Kit (fuse tap power)](https://kaltec.au) | Wired CarPlay / Wireless CarPlay | $150 AUD / $170 AUD |
+| [FG Falcon Single-DIN Replacement for Tissue Box (the bracket)](https://kaltec.au) | | $30 AUD |
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-parts-cig.jpg" alt="Cigarette power kit: head unit fitted in the bracket, cigarette power lead and AUX lead" height="260">
   <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-fuse-tap.jpg" alt="Fuse tap power kit: head unit fitted in the bracket, fuse tap power lead and RCA-to-AUX lead" height="260">
 </p>
 
-**What's in a kit:** a single-DIN CarPlay head unit (wired or wireless), already fitted in the KALTEC bracket (printed in ASA, with HE08 clips fitted, plus spares), an RCA-to-AUX lead, and the power lead (cigarette or fuse tap). A QR card in the box links to the [kit guide](kit-guide.md).
+**What's in a kit:** a single-DIN CarPlay head unit (wired or wireless), already fitted in the KALTEC bracket (printed in ASA, with HE08 clips fitted, plus spares), an RCA-to-AUX lead, and the power lead (cigarette or fuse tap). There's nothing to assemble: the unit and bracket go in as one. A QR card in the box links to the [kit guide](kit-guide.md).
 
-- **Wired or wireless:** both are available at launch. Wireless is A$20 more; nothing else differs.
-- **The bracket:** black ASA, in a textured or carbon fibre finish. The carbon fibre texture comes from printing the first layer on a carbon fibre build plate.
-- **Harnesses:** a power lead plus an RCA-to-AUX lead. They suit most aftermarket single-DIN head units, so if you already have a screen, the bracket plus a harness is all you need.
-- **Shipping:** anywhere in Australia, A$21 standard or A$26 express. New Zealand, A$45 standard or A$65 express. Free pickup in Perth.
-- **Returns:** no change-of-mind returns. If anything arrives faulty or not as described, email us and we'll sort it out.
+- **Wired or wireless:** Wireless CarPlay is $20 AUD more; nothing else differs.
+- **The bracket:** black automotive-grade ASA with a heat-protecting clear coat, with the Ford interior clips fitted, plus spares. It holds any standard single-DIN head unit.
+- **Shipping:** Australia Post. Australia $20 AUD standard (3–5 business days) or $25 AUD express (1–3). New Zealand $45 AUD standard (7–10) or $65 AUD express (3–5). Free local pickup, Perth (6025). We dispatch within 5 business days.
+- **Returns:** no change-of-mind returns. If anything arrives faulty or not as described, email aaron@kaltec.au and we'll sort it out.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/cig-harness.jpg" alt="Cigarette to Power Harness: cigarette power lead and RCA-to-AUX lead" height="240">
-  <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/fuse-lead.jpg" alt="Fuse Box to Power Harness: power plug, ground terminal and two fuse taps" height="240">
+  <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-installed-cig.jpg" alt="Cigarette power kit fitted in an FG Falcon, plugged into the cigarette socket below the head unit" height="260">
+  <img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-installed-fuse-tap-angle.jpg" alt="Fuse tap power kit fitted in an FG Falcon, with no cables on show and the cigarette socket left free" height="260">
 </p>
-
-> **TODO (Aaron):** photos of the carbon fibre finish bracket and the wireless head unit (both ready 1 December).
-
-**A$20 off before launch:** join the list before kaltec.au launches and get A$20 off any full kit: email [preorder@kalteclabs.com](mailto:preorder@kalteclabs.com). Everyone on the list gets their own one-use code at launch, valid until 28 February 2027 on any kit (wired or wireless). It doesn't apply to brackets or harnesses. No money is taken now, and the list closes when the full site goes live.
 
 Got a kit? The **[kit guide](kit-guide.md)** walks you through fitting it.
 
@@ -154,4 +145,4 @@ Credit KALTEC with a link to this repo, and release anything you change under th
 
 **KALTEC · CC BY-SA 4.0 · [github.com/kalteclabs/fg-falcon-carplay-unit](https://github.com/kalteclabs/fg-falcon-carplay-unit)**
 
-FG FALCON SINGLE-DIN Head Unit README v1.8 · 30 November 2026
+FG FALCON SINGLE-DIN Head Unit README v1.9 · 3 December 2026

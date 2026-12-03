@@ -1,6 +1,6 @@
 <img alt="KALTEC · FG FALCON CARPLAY UNIT · INSTALL GUIDE" src="https://raw.githubusercontent.com/kalteclabs/.github/main/brand/fg/kaltec-fg-install-header.png" width="100%">
 
-### Install guide to build and install your own FG Falcon CarPlay unit for about A$70 in parts, all provided free by KALTEC.
+### Install guide to build and install your own FG Falcon CarPlay unit for about $70 AUD in parts, all provided free by KALTEC.
 **For FG-X and FG MkI and MkII Falcons. Not suitable for FPV.**
 
 **Jump to:** [Steps](#1-take-out-the-tissue-box) · [Parts list](parts-list.md) · [Troubleshooting](parts-list.md#troubleshooting)
@@ -22,10 +22,8 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/kalteclabs/.github/main/fg-falcon-carplay-unit/images/kit-fuse-tap.jpg" alt="Head unit in the bracket with the fuse tap power lead and RCA-to-AUX lead" height="260"></p>
 
-> **TODO (Aaron):** video links for the install guide (cigarette power and fuse tap power).
-
 > [!TIP]
-> **Rather not build it?** A KALTEC kit has everything ready, so you just pop the tissue box out and plug it in. Kits are at [kaltec.au](https://kaltec.au), or email [preorder@kalteclabs.com](mailto:preorder@kalteclabs.com). Prices are on the [kits and parts](README.md#kits-and-parts) page, and kit owners can follow the shorter [kit guide](kit-guide.md).
+> **Rather not build it?** A KALTEC kit has everything ready, so you just pop the tissue box out and plug it in. Ready-made kits are at [kaltec.au](https://kaltec.au). Use code XMAS10 for $10 AUD off any order until 26 December 2026. Prices are on the [kits and parts](README.md#kits-and-parts) page, and kit owners can follow the shorter [kit guide](kit-guide.md).
 >
 > Otherwise, the DIY setup needs a power lead, the 3D printed bracket ([file provided free](free-bracket.md)) and your head unit of choice. Follow the steps below to get up and running.
 
@@ -78,7 +76,7 @@ _The clips are fragile when you flex them off the tissue box. If one breaks, a 5
 **If you're powering the unit via the fuse box**, skip this step and go to [step 7](#7-fuse-box-power).
 
 > [!IMPORTANT]
-> **Got a KALTEC kit or Cigarette to Power Harness?** Skip this step, connect your power lead and go straight to [step 4](#4-plug-in).
+> **Got a KALTEC kit?** Skip this step, connect your power lead and go straight to [step 4](#4-plug-in).
 
 You're joining the head unit's power plug to a cigarette plug lead. Only three wires get used.
 
@@ -202,7 +200,7 @@ If your unit came with a metal sleeve, remove it first. Then press the head unit
 ## 7. FUSE BOX POWER
 
 > [!TIP]
-> **Got a KALTEC fuse tap power kit or Fuse Box to Power Harness?** Skip 7.1 and start at [7.2](#72-connect-the-ground).
+> **Got a KALTEC fuse tap power kit?** Skip 7.1 and start at [7.2](#72-connect-the-ground).
 
 Your head unit comes with a power plug, and we only need 3 of its wires. The two power wires get extended to reach the fuse box and plug into it with fuse taps. The ground wire goes to a bolt in the slot. Check your manual for the right wires. They're usually:
 
@@ -310,4 +308,4 @@ Your power plug is now grounded, connected to the fuse box and waiting in the sl
 
 This guide and its photos are free to share and adapt under CC BY-SA 4.0: credit KALTEC with a link to this repo. The bracket design is free to build, change and sell under CERN-OHL-S-2.0.
 
-FG FALCON SINGLE-DIN Head Unit Install Guide v1.7 · 28 November 2026
+FG FALCON SINGLE-DIN Head Unit Install Guide v1.8 · 3 December 2026
